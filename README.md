@@ -1,5 +1,8 @@
 # Automated Data Analytics Pipeline
 
+<img width="1217" height="1292" alt="Automated Data Workflow Pipeline" src="https://github.com/user-attachments/assets/16e87641-c3e7-4af7-8805-9d5a1d49fc68" />
+
+
 A beginner-level Python project that automates the process of importing, cleaning, categorising, analysing, and saving data using Pandas and NumPy.
 
 ## About the Project
