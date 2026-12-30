@@ -1,0 +1,151 @@
+id,name,study_hrs,attend,prev,sleep,exam
+S001,Nisha,5.1,79,,8.8,74
+S002,Ishaan,3.8,,83,,
+S003,Maya,3.4,NaN,74/100,4.7,45
+S004,Rahul,3.2 hrs,66,NaN,NaN,47
+S005,Karan,6.8 hrs,,,,NaN
+S006,Vikram,4.4 hrs, 64 %,NaN,6.3,65
+S007,Tanvi,3.1,,69/100,5.7,71
+S008,Priya,2.0 hrs,85%,34,5.4,39%
+S009,Pooja,NaN,84%,NaN,6.6,57
+S010,Sahil,  2.9,NaN,89,7.4 hrs,50
+S011,Karan,4.8h,,NaN,7.7,NaN
+S012,Meera,5.9,145%,,7.4,81
+S013,Varun,3.3 hrs,79,50/100,5.6,59%
+S014,Nisha,NaN,80,88,7.4,81
+S015,Manav,4.9h,,,,46
+S016,Dev,5.7,NaN,,7.1,52
+S017,Kavya,,87%,,,NaN
+S018,Ishaan,NaN,95,75,6.4,70
+S019,Aditi,4.4h,96,57,NaN,
+S020,Sneha,1.6 hrs,,74/100,7.0 hrs,
+S021,Kavya,1.7,75%,63,6.0,
+S022,Karan,4.9h,,NaN,7.3 hrs,NaN
+S023,Aditi,NaN,81,71,NaN,45%
+S024,Rahul,4.7,81,48,,66
+S025,Yash,,NaN,95,5.3 hrs,90%
+S026,Dev,  8.1,NaN,59,NaN,130
+S027,Manav,1.4h,,50,7.6,32
+S028,Vikram,7.0, 70 %,64,,
+S029,Ananya,4.6,NaN,41,,59
+S030,Diya,5.6 hrs,63,46,7.6,NaN
+S031,Tanvi,4.7,NaN,57,7.3 hrs,66
+S032,Pooja,NaN,109%,78,5.6,73
+S033,Maya,2.4,93,,6.0 hrs,77
+S034,Tanvi,4.9,94,,6.7 hrs,NaN
+S035,Kabir,ten,NaN,NaN,7.4 hrs,57
+S036,Riya,5.7h, 82 %,,,114
+S037,Kavya,  5.3,69,50,7.6,59
+S038,Sneha,5.5,NaN,NaN,6.0,NaN
+S039,Ishaan,3.4,94,,,66
+S040,Ishaan,4.9,68,72,7.1,NaN
+S041,Ishaan,4.8h,,89/100,8.3,NaN
+S042,Priya,  2.5,89,79/100,7.6 hrs,100
+S043,Pooja,5.2,,87/100,7.8,79%
+S044,Vikram,  5.6,,65,,
+S045,Nisha,8.4,53,82/100,,87
+S046,Yash,6.2,82,50,6.1,NaN
+S047,Kavya,2.9,145%,70,6.2,81%
+S048,Varun,5.3, 51 %,NaN,6.2,78
+S049,Nisha,2.8,80,79,8.0,50%
+S050,Arjun,  3.6,74,58/100,9.1,60
+S051,Aditi,1.9, 95 %,108,8.2 hrs,58
+S052,Vikram,  3.3,101,57,7.5,65
+S053,Neha,2.5,,20,5.8,30
+S054,Isha,  2.0,NaN,NaN,6.5,46
+S055,Simran,6.8,60,90,NaN,77
+S056,Manav,5.0 hrs, 84 %,59,NaN,62
+S057,Isha,4.4,NaN,98,5.5 hrs,
+S058,Isha,NaN,79%,80,14.5,
+S059,Ishaan,3.8h, 74 %,59,,
+S060,Rohan,  3.0,95%,75,8.0,70%
+S061,Dev,2.7,73,NaN,7.7,NaN
+S062,Ananya,4.4,101%,59,7.7,62
+S063,Rohan,3.8, 98 %,NaN,,86
+S064,Dev,4.2,,NaN,7.4,
+S065,Pooja,4.4,90%,55,9.5,
+S066,Karan,2.0,99%,84,NaN,69
+S067,Riya,NaN,68,,,75
+S068,Simran,  3.9,69%,64,7.5,
+S069,Vikram,2.7h,85,74,6.4,55
+S070,Nisha,4.6h,60,,6.1 hrs,NaN
+S071,Riya,,NaN,85,6.8,79
+S072,Maya,2.4,NaN,64,7.4,NaN
+S073,Karan,5.1, 104 %,68,7.5,80
+S074,Aditya,3.5,85%,70,,55
+S075,Manav,4.2,89%,NaN,8.2 hrs,NaN
+S076,Sahil,2.8,95,73,9.6,53%
+S077,Aarav,2.7,,31,6.4 hrs,
+S078,Varun,4.5 hrs,87%,103,,-8
+S079,Varun,2.6, 89 %,46,9.2,58%
+S080,Aditya,3.4h,56,94,6.9,
+S081,Meera,,73%,70,7.1,45
+S082,Aditya,,,NaN,7.1,74
+S083,Pooja,5.5h,65,NaN,8.5,61
+S084,Pooja,,105%,,8.4,63%
+S085,Dev,7.9, 108 %,NaN,8.2,94
+S086,Neha,,67,NaN,NaN,
+S087,Sahil,2.1 hrs,51%,65/100,7.9,
+S088,Om,NaN,NaN,45,,57
+S089,Sahil,4.9h,NaN,32,,38%
+S090,Sneha,,,53,NaN,54
+S091,Meera,,,52/100,,
+S092,Maya,2.8,NaN,NaN,6.3,37%
+S093,Karan,7.7,150,57,7.3,78%
+S094,Dev,NaN, 91 %,83/100,6.4 hrs,
+S095,Meera,  3.7,,42,,62
+S096,Rohan,NaN,90,75,,78
+S097,Ishaan,4.0 hrs,67,41,7.2,42
+S098,Arjun,1.6, 72 %,50/100,,NaN
+S099,Meera,, 104 %,71/100,6.0,84
+S100,Nisha,5.2,66,66/100,5.9,54
+S101,Yash,  5.9,110,NaN,7.7,60
+S102,Kavya,3.3, 73 %,,NaN,NaN
+S103,Dev,NaN, 81 %,NaN,,NaN
+S104,Vikram,  5.6,89,,7.1 hrs,73%
+S105,Ananya,1.2 hrs,,58,NaN,37%
+S106,Nisha,1.0 hrs,57%,70/100,7.3,
+S107,Rohan,5.3 hrs,57%,68,5.5,NaN
+S108,Rahul,4.3,69,63,8.2 hrs,
+S109,Priya,5.7 hrs,65,79/100,8.7 hrs,52
+S110,Karan,  2.8, 90 %,66,7.4,51%
+S111,Aditi,3..5,NaN,91/100,7.3 hrs,80
+S112,Rohan,, 74 %,NaN,,
+S113,Karan,4.7 hrs, 113 %,85,6.6,92%
+S114,Arjun,3.5, 51 %,51,,
+S115,Yash,,,75,6.7 hrs,80
+S116,Dev,0.2, 85 %,NaN,NaN,
+S117,Aarav,4.8,,81/100,9.7,76%
+S118,Kabir,4.6,75%,54/100,8.0,51
+S119,Kavya,NaN,74%,78/100,7.4,80%
+S120,Ananya,3.3, 77 %,52,,NaN
+S121,Neha,NaN,68,,8.6,
+S122,Neha,7.6,70,47,4.9,NaN
+S123,Priya,5.4 hrs,81,75/100,,99
+S124,Isha,4.4 hrs, 83 %,,7.6,76
+S125,Kabir,2.8,89,103,8.6,NaN
+S126,Aarav,3.3h,NaN,,7.1 hrs,69%
+S127,Riya,1.2 hrs,104,NaN,,
+S128,Ishaan,1.2,,71,,NaN
+S129,Yash,3.6,NaN,65,14.5,NaN
+S130,Manav,NaN,41,NaN,,65
+S131,Aarav,, 98 %,65,5.7 hrs,109
+S132,Nisha,  4.3,,69,7.2 hrs,65
+S133,Sahil,3.2h,NaN,NaN,6.3 hrs,52%
+S134,Vikram,4.4h,78%,97,3.8,91
+S135,Maya,  6.4,50,63/100,NaN,NaN
+S136,Manav,,65%,101,8.1 hrs,84
+S137,Kabir,  5.5,65,60,7.6,54
+S138,Ananya,5.5h,NaN,63,NaN,74
+S139,Rahul,3.6 hrs,,50/100,7.7 hrs,NaN
+S140,Tanvi,3.6 hrs,,47/100,,
+S141,Arjun,  3.3,97,57,5.3,41
+S142,Aditi,5.3 hrs,62%,,NaN,102
+S143,Arjun,NaN, 80 %,,NaN,63
+S144,Aditya,  6.2,83%,72,6.6,78
+S145,Pooja,4.8 hrs,56%,45,,NaN
+S146,Tanvi,3.9,82,76,,59%
+S147,Ananya,4.6h,67,77,5.0,80
+S148,Aditya,5.1,85%,87,,NaN
+S149,Priya,0.9h,62,58,NaN,45
+S150,Riya,2.9,,56/100,6.3,38
